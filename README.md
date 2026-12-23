@@ -1,5 +1,9 @@
 # Setify
 
+## Demo
+
+[Watch the end-to-end demo (Gunna)](assets/setify-gunna-e2e-demo.webm)
+
 Check out project here: [www.setify.studio]
 
 ## Why Setify?
