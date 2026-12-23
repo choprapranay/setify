@@ -4,7 +4,7 @@
 
 [Watch the end-to-end demo (Gunna)](assets/setify-gunna-e2e-demo.webm)
 
-Check out project here: [www.setify.studio]
+Check out project here: [[setify.studio](https://setify-rouge.vercel.app/)]
 
 ## Why Setify?
 
